@@ -1,4 +1,4 @@
 *.xml
 *.iml
 build/
-cmake-build-debug/
+cmake-build-debug/.idea/

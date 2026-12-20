@@ -65,8 +65,8 @@ Build system: **CMake 3.16+**
 
 **1. Clone o repositório:**
 ```bash
-git clone https://github.com/luizfaria1989/G5_Grafos_EDA2-2026.1.git
-cd G5_Grafos_EDA2-2026.1
+git clone https://github.com/luizfaria1989/maze-solver.git
+cd maze-solver
 ```
 
 **2. Crie a pasta de build e compile (sem visualização gráfica):**
