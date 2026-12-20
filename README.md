@@ -1,16 +1,11 @@
-# G5_Grafos_EDA2-2026.1
+# Maze Solver: grafos com BFS e DFS
 
-# Grafos — BFS e DFS
+Resolução de labirintos modelados como grafos, com **BFS** e **DFS**, 11 geradores de labirinto e visualização animada em SFML.
 
-Número da Lista: G5  
-Conteúdo da Disciplina: Grafos
-
-## Alunos
-
-| Matrícula | Aluno |
-| -- | -- |
-| 23/1011696 | Luiz Guilherme Morais da Costa Faria |
-| 23/1030771 | Henrique F G Passos |
+![C++17](https://img.shields.io/badge/C%2B%2B17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
+![SFML (opcional)](https://img.shields.io/badge/SFML_%28opcional%29-8CC445?style=for-the-badge&logo=sfml&logoColor=white)
+[![Apresentação](https://img.shields.io/badge/Apresenta%C3%A7%C3%A3o-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=B_wanvvpzsQ)
 
 ## Sobre
 
@@ -32,10 +27,6 @@ São gerados 11 tipos diferentes de labirinto (Recursive Backtracker,
 Prim, Kruskal, Divisão Recursiva, Árvore Binária, Sidewinder, Hunt and
 Kill, Wilson, Eller, Braided e Salas), permitindo comparar o
 comportamento dos algoritmos em diferentes estruturas de grafo.
-
-## Vídeo de Apresentação
-
-https://www.youtube.com/watch?v=B_wanvvpzsQ
 
 ## Screenshots
 
@@ -74,7 +65,7 @@ Build system: **CMake 3.16+**
 
 **1. Clone o repositório:**
 ```bash
-git clone https://github.com/eda2-2026/G5_Grafos_EDA2-2026.1.git
+git clone https://github.com/luizfaria1989/G5_Grafos_EDA2-2026.1.git
 cd G5_Grafos_EDA2-2026.1
 ```
 
@@ -142,3 +133,10 @@ src/
 └── Visualization/
     └── MazeRenderer.cpp
 ```
+
+## Contexto acadêmico
+
+Trabalho em dupla da disciplina **Estruturas de Dados e Algoritmos 2** (FCTE/UnB, 2026.1), no conteúdo de **Grafos**. O desenvolvimento aconteceu no repositório [`eda2-2026/G5_Grafos_EDA2-2026.1`](https://github.com/eda2-2026/G5_Grafos_EDA2-2026.1), da organização da disciplina; este repositório é um fork dele.
+
+**Autores**: Luiz Guilherme Morais da Costa Faria e Henrique F G Passos<br>
+**Apresentação em vídeo**: [https://www.youtube.com/watch?v=B_wanvvpzsQ](https://www.youtube.com/watch?v=B_wanvvpzsQ)
