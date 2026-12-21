@@ -7,6 +7,13 @@ Resolução de labirintos modelados como grafos, com **BFS** e **DFS**, 11 gerad
 ![SFML (opcional)](https://img.shields.io/badge/SFML_%28opcional%29-8CC445?style=for-the-badge&logo=sfml&logoColor=white)
 [![Apresentação](https://img.shields.io/badge/Apresenta%C3%A7%C3%A3o-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=B_wanvvpzsQ)
 
+## Destaques
+
+- **Estruturas de dados feitas do zero:** vetor dinâmico, fila e pilha próprios, sem os contêineres da biblioteca padrão.
+- **11 geradores de labirinto**, como Recursive Backtracker, Prim, Kruskal, Wilson e Eller, para comparar BFS e DFS em grafos de formatos diferentes.
+- **Visualização animada em SFML** da busca, passo a passo.
+- **Além do pedido:** componentes conectados e grafo reverso.
+
 ## Sobre
 
 Este projeto implementa grafos aplicados à resolução de labirintos,
